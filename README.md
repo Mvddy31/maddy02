@@ -29,8 +29,8 @@ class DataAnalyst:
 
         self.stack = [
             "Python", "MySQL", "Power BI",
-            "Pandas", "NumPy", "Seaborn",
-            "Matplotlib", "Excel"
+            "Pandas", "Seaborn",
+            "Matplotlib" .
         ]
 
         self.currently_learning = [
@@ -41,7 +41,7 @@ class DataAnalyst:
 
         self.fun_fact = """
           My final year project analyzed 97 compounds
-          in seaweed — now I analyze datasets instead 🌿
+          in seaweed (rhodophyta) — now I analyze datasets instead 🌿
         """
 
     def motto(self):
